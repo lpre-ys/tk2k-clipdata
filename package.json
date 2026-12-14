@@ -21,11 +21,11 @@
     "babel-loader": "^10.1.1",
     "cross-env": "^10.1.0",
     "eslint": "^10.16.0",
-    "eslint-plugin-jest": "^29.17.2",
+    "eslint-plugin-jest": "^29.17.4",
     "globals": "^17.15.0",
     "jest": "^30.5.2",
     "webpack": "^5.113.0",
-    "webpack-cli": "^7.3.1"
+    "webpack-cli": "^7.3.3"
   },
   "dependencies": {
     "iconv-lite": "^0.7.3"
